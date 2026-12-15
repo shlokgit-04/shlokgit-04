@@ -1,16 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:818cf8,100:22d3ee&height=200&section=header&text=Shlok%20Vane&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Backend%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Security&descSize=18&descAlignY=56&descColor=22d3ee&animation=fadeIn" width="100%" alt="banner"/>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+agentic+AI+and+security+tooling;44%2B+hackathons+on+Devpost+%7C+18%2B+shipped+projects;Daily+DSA+grinder+%7C+GitHub+streak+keeper;Secretary%2C+YUKTI+%7C+Polytechnic%2C+Pune" alt="typing svg"/>
-
-<a href="https://shlokgit-04.github.io"><img src="https://img.shields.io/badge/Portfolio-shlok.is--a.dev-00b4d8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://devpost.com/vaneshlok04"><img src="https://img.shields.io/badge/Devpost-42%2B+hackathons-0052CC?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"/></a>
-<a href="https://leetcode.com/u/lu_cifer/"><img src="https://img.shields.io/badge/LeetCode-lu__cifer-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-<a href="mailto:vaneshlok04@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
-
 ## About Me
 
 - 2nd-year polytechnic (Computer Science) student at **Cusrow Wadia Institute of Technology, Pune**, class of 2028
@@ -18,7 +5,7 @@
 - Software engineering intern at **Nurofin** (fintech + AI): built the vendor-payment workflow for nurofin.in
 - Security-curious: CTFs, network scanning, LLM-agent safety (Prompt-Injection Gatekeeper, Gate Console)
 - **44 hackathons entered on Devpost**: Next Byte Hacks, EthnoHack, Orcathon, Codegeist 2026, NexHack 2.0 (shortlisted) and counting
-- Daily DSA streak: one repo, one problem a day, tests green every night
+- Daily grind: **10+ LeetCode problems a night**, commits spread across repos, tests green every night
 - Secretary of **YUKTI**, coordinating campus initiatives and events
 
 ## Skills
