@@ -5,7 +5,7 @@
 - Software engineering intern at **Nurofin** (fintech + AI): built the vendor-payment workflow for nurofin.in
 - Security-curious: CTFs, network scanning, LLM-agent safety (Prompt-Injection Gatekeeper, Gate Console)
 - **44 hackathons entered on Devpost**: Next Byte Hacks, EthnoHack, Orcathon, Codegeist 2026, NexHack 2.0 (shortlisted) and counting
-- Daily grind: **10+ LeetCode problems a night**, commits spread across repos, tests green every night (Day 62 in: 10/10 accepted, 124 solved)
+- Daily grind: **10+ LeetCode problems a night**, commits spread across repos, tests green every night (Day 63 in: 10/10 accepted, 134 solved)
 - Secretary of **YUKTI**, coordinating campus initiatives and events
 
 ## Skills
